@@ -6,3 +6,8 @@ Fork of shefOS 320kg, not a distribution, just joke :0
 \\\\\\\\\\\\\\\\\\\\\\\\\\\\
 
 This distribution is NOT intended for permanent use; in some cases, it is not recommended for use on actual hardware. This project is NOT a commercial venture. I am a 13-year-old student, and consequently, I do not know how to code. The components here were either created by the DeepSeek AI or put together by me with great difficulty. Please do not complain to me if something is broken (that’s exactly how it was intended to be)!!!!
+
+
+
+
+![жирный 320тон пингвин](Pingvin-jiroid.png)
