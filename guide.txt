@@ -1,0 +1,25 @@
+И тааааааак. СМотрите ребяткии, данный репозиторий - полная хуня. КОроЧ, гайд, как поставить данное создание :
+Загружаетесь с флекши в livecd https://shefos.org/download/
+СКачал, потом короч открываешь терминал
+и бахаешь туда команды 
+
+git clone https://github.com/hetrolakne-creator/ShefOS-fork-not-320kg-320ton
+cd ShefOS-fork-not-320kg-320ton
+
+sh install.sh
+
+И все. Вот твой недо-калловый форк, idk :3
+
+\\\\\\\\\\\\\\\\\\\\
+
+Sooooo, listen up, guys—this repository is total crap. Anyway, here’s a guide on how to install this "creation":
+Boot from a flash drive into the live CD: https://shefos.org/download/
+Once you’ve downloaded it, open up your terminal
+and run these commands:
+
+git clone https://github.com/hetrolakne-creator/ShefOS-fork-not-320kg-320ton
+cd ShefOS-fork-not-320kg-320ton
+
+sh install.sh
+
+And that’s it. There’s your half-baked, shitty fork—idk :3
